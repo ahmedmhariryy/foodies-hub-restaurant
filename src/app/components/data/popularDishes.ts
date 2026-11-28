@@ -1,0 +1,170 @@
+export interface PopularDish {
+  id: string;
+  name: string;
+  description: string;
+  price: number;
+  image: string;
+  badge?: string;
+  category: string;
+  dietaryTags?: string[];
+  allergens?: string[];
+}
+
+export const popularDishes: PopularDish[] = [
+  {
+    id: "ember-house-burger",
+    name: "Ember House Burger",
+    description: "Double-grilled beef, cheddar, lettuce, tomato, and house sauce.",
+    price: 1250,
+    image: "/images/menu/burgers/ember-house-burger.jpg",
+    badge: "Featured",
+    category: "burgers",
+  },
+  {
+    id: "smash-cheeseburger",
+    name: "Double Smash Cheeseburger",
+    description: "Two seared beef patties, melted cheese, pickles, and a toasted sesame bun.",
+    price: 1450,
+    image: "/images/menu/burgers/smash-cheeseburger.jpg",
+    category: "burgers",
+  },
+  {
+    id: "crispy-chicken-burger",
+    name: "Crispy Chicken Burger",
+    description: "Crunchy fried chicken, cool lettuce, pickles, and creamy house dressing.",
+    price: 1100,
+    image: "/images/menu/burgers/crispy-chicken-burger.jpg",
+    category: "burgers",
+  },
+  {
+    id: "charred-garden-pizza",
+    name: "Charred Garden Pizza",
+    description: "Roasted tomato, mozzarella, fresh basil, and a crisp stone-baked crust.",
+    price: 1550,
+    image: "/images/menu/pizza/charred-garden-pizza.jpg",
+    badge: "Featured",
+    category: "pizza",
+  },
+  {
+    id: "pepperoni-pizza",
+    name: "Pepperoni Fire Pizza",
+    description: "Pepperoni, mozzarella, and tomato sauce on an oven-baked crust.",
+    price: 1750,
+    image: "/images/menu/pizza/pepperoni-pizza.jpg",
+    category: "pizza",
+  },
+  {
+    id: "margherita-pizza",
+    name: "Basil Margherita",
+    description: "Fresh basil, creamy mozzarella, and bright tomato on a blistered crust.",
+    price: 1350,
+    image: "/images/menu/pizza/margherita-pizza.jpg",
+    category: "pizza",
+  },
+  {
+    id: "pesto-farfalle",
+    name: "Garden Pesto Farfalle",
+    description: "Bow-tie pasta tossed with basil pesto, cherry tomatoes, and garden greens.",
+    price: 1150,
+    image: "/images/menu/pasta/pesto-farfalle.jpg",
+    category: "pasta",
+  },
+  {
+    id: "tuscan-tagliatelle",
+    name: "Tuscan Tagliatelle",
+    description: "Ribbon pasta with a rich tomato cream, mushrooms, herbs, and parmesan.",
+    price: 1350,
+    image: "/images/menu/pasta/creamy-tuscan-tagliatelle.jpg",
+    category: "pasta",
+  },
+  {
+    id: "pomodoro-spaghetti",
+    name: "Pomodoro Spaghetti",
+    description: "Slow-simmered tomato, garlic, olive oil, and fresh basil over spaghetti.",
+    price: 1050,
+    image: "/images/menu/pasta/spaghetti-pomodoro.jpg",
+    category: "pasta",
+  },
+  {
+    id: "smoky-grill-platter",
+    name: "Smoky Grill Platter",
+    description: "Slow-smoked ribs and char-grilled cuts with fries and house barbecue dip.",
+    price: 2450,
+    image: "/images/menu/bbq/smoky-grill-platter.jpg",
+    badge: "Featured",
+    category: "bbq",
+  },
+  {
+    id: "smokehouse-sharing-board",
+    name: "Smokehouse Sharing Board",
+    description: "A mix of grilled meats, crisp sides, and sauces for sharing.",
+    price: 2850,
+    image: "/images/menu/bbq/middle-eastern-mixed-grill.jpg",
+    category: "bbq",
+  },
+  {
+    id: "sticky-bbq-wings",
+    name: "Sticky BBQ Wings",
+    description: "Glazed chicken wings with a cool herb dip and crunchy slaw.",
+    price: 1250,
+    image: "/images/menu/bbq/chicken-wings.jpg",
+    category: "bbq",
+  },
+  {
+    id: "chocolate-mousse-parfait",
+    name: "Chocolate Mousse Parfait",
+    description: "Chocolate mousse, cream, and cookie crumb served chilled.",
+    price: 750,
+    image: "/images/menu/desserts/chocolate-mousse-parfait.jpg",
+    category: "desserts",
+  },
+  {
+    id: "triple-chocolate-cake",
+    name: "Triple Chocolate Cake",
+    description: "Soft chocolate sponge finished with a glossy ganache and cocoa cream.",
+    price: 850,
+    image: "/images/menu/desserts/triple-chocolate-cake.jpg",
+    badge: "Featured",
+    category: "desserts",
+  },
+  {
+    id: "strawberry-panna-cotta",
+    name: "Strawberry Panna Cotta",
+    description: "Silky vanilla cream topped with fresh strawberry and berry compote.",
+    price: 700,
+    image: "/images/menu/desserts/strawberry-panna-cotta.jpg",
+    category: "desserts",
+  },
+  {
+    id: "classic-cola",
+    name: "Classic Cola",
+    description: "Chilled cola served over ice. Brand and serving size are illustrative.",
+    price: 250,
+    image: "/images/menu/drinks/cola-classic.jpg",
+    category: "drinks",
+  },
+  {
+    id: "fresh-lemonade",
+    name: "Fresh Mint Lemonade",
+    description: "Fresh lemon juice, mint, and sparkling water over ice.",
+    price: 450,
+    image: "/images/menu/drinks/fresh-lemonade.jpg",
+    category: "drinks",
+  },
+  {
+    id: "citrus-cooler",
+    name: "Citrus Cooler",
+    description: "A bright house blend of lemon, orange, mint, and crushed ice.",
+    price: 500,
+    image: "/images/menu/drinks/citrus-cooler.jpg",
+    category: "drinks",
+  },
+  {
+    id: "berry-mocktail",
+    name: "Berry Mint Mocktail",
+    description: "Mixed berries, lime, mint, and soda over plenty of ice.",
+    price: 600,
+    image: "/images/menu/drinks/berry-mint-mocktail.jpg",
+    category: "drinks",
+  },
+];
